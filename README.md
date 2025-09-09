@@ -1,2 +1,16 @@
 # resume-do-dia-hj
-Resumo da lições de aprendizado da Introdução AZ-900 Lab na DIO
+Resumo da lições de aprendizado da Introdução AZ-900 Lab na DIO.
+introdução ao curso Microsoft Azure - AZ-900
+Conceitos Básicos
+Virtualização - Nuvem - baixo custo - servidores Remotos
+Computação em Nuvem - criar um dominio 
+criar conta gratuita no Microsoft Azure
+comptução na nuvem - conceitos - virtulização do ambiente antes físco agora em nuvem
+modelos de nuvens Pública, Privada e Híbrida.
+compração de modelos de nuvens Pública, Privada e Híbrda.
+modelos CAPEX E OPEX.
+CAPEX Despesas de Capital investimento de longo prazo em infraestrutura.
+APEX Despesas Operacionais investimento em produtos e serviçoes a curto prazo conforme o uso
+
+
+
